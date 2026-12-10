@@ -24,19 +24,22 @@ Built **trading bots, indicators, and automation tools** using Pine Script.
 ## My Skills
 
 - 👨‍💻 **Languages**  
-  Python, C, Java, Scala, Assembly, Pine Script, Solidity, JavaScript, TypeScript
+  TypeScript, JavaScript, Python, Solidity, Pine Script, C, Java, Scala, Assembly
 
-- ⚙️ **Frameworks & Tools**  
-  Brownie, Hardhat, React, Node.js, Next.js, Vite.js
+- ⚛️ **Frontend**  
+  React, Next.js, Tailwind, Bootstrap, shadcn/ui, Motion, HTML & CSS, Zustand, TanStack Query
 
-- 🎨 **Frontend**  
-  HTML, CSS, Bootstrap, Tailwind, Shadcn & other libraries
+- 📱 **Mobile**  
+  React Native, Expo
 
-- 💽 **Databases**  
-  SQL, Supabase, Firebase, Drizzle and other ORMs, General DB Management
+- ⚙️ **Backend & Data**  
+  Node.js, REST APIs, tRPC, PostgreSQL, Drizzle, Supabase, SQLite/Turso, Neon
 
-- ➕ **Other Tools**  
-  Git, Docker, Linux/Bash, Web3 integrations
+- 🔗 **Web3**  
+  Hardhat, wagmi/viem, Privy, Safe, SIWE, Reown AppKit, OnchainKit, Farcaster & Base mini apps
+
+- 🧪 **Testing, Tooling & Extra**  
+  Vitest, Jest, Git, CI/CD, Docker, Vercel, AWS S3, Linux/Bash
 
 + And more! :D
 
